@@ -1,5 +1,68 @@
 # Issues Cerrados - Servicio Core
 
+## #14: build(release): release 0.1.0 and update dependencies
+**Creado:** 2025-06-30T18:37:56+00:00
+**Cerrado:** 2025-06-30T18:38:53+00:00
+
+**Milestone:** Mejoras Stock
+
+**Labels:** documentation, dependencies
+
+## Descripción
+Este PR actualiza la versión del proyecto a 0.1.0, incorpora las últimas actualizaciones de dependencias y actualiza la documentación del proyecto. Resuelve la issue #13.
+
+## Cambios Realizados
+- [x] Actualización de la versión del proyecto a `0.1.0` en `pom.xml`.
+- [x] Actualización de las versiones de Spring Boot, Spring Cloud y SpringDoc OpenAPI.
+- [x] Adición de la dependencia `feign-hc5`.
+- [x] Actualización de `CHANGELOG.md` con las nuevas entradas de funcionalidades.
+- [x] Actualización de `README.md` con las nuevas versiones de dependencias y un badge de versión.
+
+## Impacto Potencial
+- [ ] Los cambios en las versiones de las dependencias podrían tener un impacto en la compatibilidad con versiones anteriores. Se recomienda una revisión exhaustiva.
+
+## Verificación
+1. `git checkout 13-actualización-de-versión-y-dependencias`
+2. `mvn clean install`
+3. `mvn spring-boot:run`
+4. Verificar que la aplicación se inicia correctamente y que las dependencias se han actualizado.
+5. Revisar `CHANGELOG.md` y `README.md` para confirmar las actualizaciones.
+
+## Notas Adicionales
+Este PR es parte del proceso de release de la versión 0.1.0.
+
+---
+
+## #13: Actualización de versión y dependencias
+**Creado:** 2025-06-30T18:22:20+00:00
+**Cerrado:** 2025-06-30T18:38:55+00:00
+
+**Milestone:** Mejoras Stock
+
+**Labels:** dependencies
+
+Se han realizado las siguientes actualizaciones en el repositorio:
+
+### `CHANGELOG.md`
+- Se ha actualizado con la nueva versión `0.1.0` y se han añadido las entradas de las nuevas funcionalidades.
+
+### `README.md`
+- Se han actualizado las versiones de Spring Boot, Spring Cloud y SpringDoc OpenAPI.
+- Se ha añadido un badge de versión para la `0.1.0`.
+
+### `pom.xml`
+- Se ha actualizado la versión de `spring-boot-starter-parent` a `3.5.3`.
+- Se ha actualizado la versión del servicio `stock-service` a `0.1.0`.
+- Se ha actualizado la versión de `spring-cloud.version` a `2025.0.0`.
+- Se ha añadido la dependencia `feign-hc5`.
+- Se ha actualizado la versión de `springdoc-openapi-starter-webmvc-ui` a `2.8.9`.
+
+### Commits Relevantes:
+- `10d83ff`: Merge pull request #12 from ETEREA-services/11-issue-actualización-de-dependencias-y-mejoras-en-documentación
+- `55382f5`: feat(deps): actualización de dependencias y mejoras en documentación
+
+---
+
 ## #12: feat(deps): actualización de dependencias y mejoras en documentación
 **Creado:** 2025-05-28T09:25:12+00:00
 **Cerrado:** 2025-05-28T09:25:45+00:00

@@ -3,6 +3,8 @@
 ## #15: Refactor: migración a Consul, actualización de dependencias y limpieza de scripts
 **Creado:** 2025-07-26T14:29:20+00:00
 
+**Milestone:** Mejoras Stock
+
 **Labels:** documentation, dependencies
 
 # Cambios recientes en el repositorio
